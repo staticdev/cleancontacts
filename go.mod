@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/emersion/go-vcard v0.1.0
-	github.com/spf13/afero v1.16.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/cobra v1.10.2
 )
 
